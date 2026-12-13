@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Which engineering discipline are you interested in? (e.g., software, civil, mechanical, electrical)",
+    "answer": "software"
+  },
+  {
+    "question": "Which city or region in Texas should the search focus on? (e.g., Austin, Dallas, Houston, or statewide)",
+    "answer": "texas"
+  },
+  {
+    "question": "Which city or region in Texas should the search focus on? (e.g., Austin, Dallas, Houston, or another area)",
+    "answer": "texas"
+  }
+]

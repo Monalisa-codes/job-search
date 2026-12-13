@@ -1,0 +1,2 @@
+search_jobs(what='Software Engineer', where='Austin, Texas', page=1) -> 50 postings
+search_jobs(what='Software Engineer', where='Austin, Texas', page=2) -> 50 postings
