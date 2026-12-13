@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+
+# The assessment document must NOT be committed
+Joveo_Talent_Agent_Assessment.pdf
+*.pdf

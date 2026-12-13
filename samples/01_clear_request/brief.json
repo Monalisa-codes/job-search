@@ -1,0 +1,319 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "generated_at": "2026-12-13T13:29:21+00:00",
+  "summary": "The Bangalore market currently shows 62 relevant Data Analyst postings, with a median posting age of just 9.8 days, indicating fresh demand. Over 51 distinct employers are hiring, but only 5 listings (8.8%) disclose salary, suggesting limited pay transparency.",
+  "insights": [
+    {
+      "finding": "62 relevant postings were identified, with 33% (share_last_7_days 0.333) posted in the last week.",
+      "confidence": "High",
+      "evidence_count": 57,
+      "basis": "demand"
+    },
+    {
+      "finding": "51 distinct employers are posting, and the top employer accounts for only 3 postings (share 0.053).",
+      "confidence": "High",
+      "evidence_count": 57,
+      "basis": "employers"
+    },
+    {
+      "finding": "Only 5 postings disclose salary (share_disclosed 0.088), with a median pay of 1,450,000 INR per year.",
+      "confidence": "Low",
+      "evidence_count": 5,
+      "basis": "compensation"
+    },
+    {
+      "finding": "SQL appears in 5 postings (share 0.088), the most common skill.",
+      "confidence": "Low",
+      "evidence_count": 5,
+      "basis": "skills"
+    },
+    {
+      "finding": "The median age of postings is 9.8 days, showing very recent activity.",
+      "confidence": "High",
+      "evidence_count": 57,
+      "basis": "recency"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "low": 1100000.0,
+      "median": 1450000.0,
+      "high": 1600000.0,
+      "currency": "INR",
+      "period": "year",
+      "based_on_postings": 5
+    },
+    "salary_note": "Middle 50% of 5 postings that state pay (9% of analysed postings).",
+    "lead_skills": [
+      "SQL",
+      "Data Analysis",
+      "Reporting",
+      "Data Validation",
+      "Python",
+      "Power BI",
+      "Data Governance",
+      "Data Warehousing"
+    ]
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "51 distinct employers for 62 postings creates strong competition for talent, and only 8.8% of listings disclose pay, making compensation a key differentiator."
+  },
+  "metrics": {
+    "postings_fetched": 71,
+    "postings_unique": 62,
+    "postings_relevant": 62,
+    "postings_analysed": 57,
+    "skills_covered": 57,
+    "api_reported_total": 63,
+    "median_age_days": 9.8,
+    "share_last_7_days": 0.333,
+    "share_last_30_days": 1.0,
+    "distinct_employers": 51,
+    "top_employers": [
+      {
+        "name": "Eurofins GSC IT DC",
+        "count": 3,
+        "share": 0.053
+      },
+      {
+        "name": "Target",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "BlackRock",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Smiths Detection",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Euromonitor",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Cisco",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Future Standard",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Labcorp",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Kyndryl",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Insight Global",
+        "count": 1,
+        "share": 0.018
+      }
+    ],
+    "top_skills": [
+      {
+        "name": "SQL",
+        "count": 5,
+        "share": 0.088
+      },
+      {
+        "name": "Data Analysis",
+        "count": 4,
+        "share": 0.07
+      },
+      {
+        "name": "Reporting",
+        "count": 3,
+        "share": 0.053
+      },
+      {
+        "name": "Data Validation",
+        "count": 3,
+        "share": 0.053
+      },
+      {
+        "name": "Python",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Power BI",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Data Governance",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Data Warehousing",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Data Science",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "Artificial Intelligence",
+        "count": 2,
+        "share": 0.035
+      },
+      {
+        "name": "SAS",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Apache Spark",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Cloud Platforms",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Salesforce",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Power Platform",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "DAX",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Power Query",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Workday",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Position Management",
+        "count": 1,
+        "share": 0.018
+      },
+      {
+        "name": "Data Lifecycle Management",
+        "count": 1,
+        "share": 0.018
+      }
+    ],
+    "salary": {
+      "currency": "INR",
+      "period": "year",
+      "n_disclosed": 5,
+      "share_disclosed": 0.088,
+      "median": 1450000.0,
+      "p25": 1100000.0,
+      "p75": 1600000.0,
+      "minimum": 600000.0,
+      "maximum": 1950000.0,
+      "n_normalised": 0,
+      "n_outliers_excluded": 0,
+      "n_estimated_excluded": 0,
+      "note": null
+    }
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_fetched": 71,
+    "postings_after_dedupe": 62,
+    "postings_relevant": 62,
+    "postings_analysed": 57,
+    "search_retries_used": 0,
+    "assumptions": [],
+    "warnings": [
+      "Job descriptions from the API are truncated, so skill counts are lower bounds."
+    ]
+  },
+  "sources": [
+    {
+      "title": "Data Analyst",
+      "company": "Target",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Cisco",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "company": "Future Standard",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Clinical Data Analyst II",
+      "company": "Labcorp",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Kyndryl",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Analyst, Data Management",
+      "company": "BlackRock",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/5999171090?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Scripbox",
+      "location": "Richmond Town, Bangalore",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "company": "Schneider Electric",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=ade69045"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Smiths Detection",
+      "location": "Bangalore, Karnataka",
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=ade69045"
+    }
+  ]
+}

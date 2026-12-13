@@ -1,0 +1,5 @@
+search_jobs(what='Data Analyst', where='Bangalore', page=1) -> 50 postings
+search_jobs(what='Data Insights Analyst', where='Bangalore', page=1) -> 1 postings
+search_jobs(what='Data Analyst', where='Bangalore', page=2) -> 13 postings
+search_jobs(what='Data Reporting Analyst', where='Bangalore', page=1) -> 5 postings
+search_jobs(what='Business Data Analyst', where='Bangalore', page=1) -> 2 postings
